@@ -9,7 +9,7 @@ export const siteConfig = {
     location: "Indonesia — @berangkal.ege",
     year: "2027",
     email: "hello@wijayastudio.id",
-    whatsapp: "https://wa.me/6281234567890",
+    whatsapp: "https://wa.me/6285171041909",
     instagram: "https://www.instagram.com/anqqawijaya/",
   },
 
