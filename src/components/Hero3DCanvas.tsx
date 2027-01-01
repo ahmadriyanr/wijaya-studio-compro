@@ -34,7 +34,8 @@ export function Hero3DCanvas() {
       iridescenceIOR: 1.4,
     });
     const sculpture = new THREE.Mesh(geometry, material);
-    sculpture.position.set(1.3, 0.1, 0);
+    sculpture.position.set(2.35, 0.05, -0.4);
+    sculpture.scale.set(0.82, 0.82, 0.82);
     scene.add(sculpture);
 
     // Floating ambient particles

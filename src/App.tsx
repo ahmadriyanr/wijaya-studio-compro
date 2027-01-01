@@ -58,6 +58,10 @@ export default function App() {
       {/* Hero Section with 3D WebGL Sculpture */}
       <section className="relative flex min-h-screen items-center overflow-hidden pt-20">
         <Hero3DCanvas />
+        <div
+          className="pointer-events-none absolute inset-0 z-[1] bg-gradient-to-r from-[#f5f2eb] via-[#f5f2eb]/85 to-transparent lg:w-3/5"
+          aria-hidden="true"
+        />
 
         <div className="relative z-10 mx-auto max-w-7xl px-6 py-24">
           <motion.div
@@ -110,8 +114,8 @@ export default function App() {
               <ArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
             </a>
             <a
-              href="#contact"
-              className="inline-flex items-center gap-2 rounded-full border border-black/25 px-7 py-3.5 text-xs font-semibold uppercase tracking-[0.18em] text-[#111111] hover:border-[#8c5a3c] hover:text-[#8c5a3c] transition-colors"
+              href="#about"
+              className="inline-flex items-center gap-2 rounded-full border border-black/25 bg-[#f5f2eb]/90 px-7 py-3.5 text-xs font-semibold uppercase tracking-[0.18em] text-[#111111] hover:border-[#8c5a3c] hover:text-[#8c5a3c] transition-colors backdrop-blur-sm"
             >
               {siteConfig.hero.secondaryCta}
             </a>
@@ -394,7 +398,7 @@ export default function App() {
               href={siteConfig.brand.whatsapp}
               target="_blank"
               rel="noreferrer"
-              className="inline-flex items-center gap-2 rounded-full bg-[#d4af37] px-8 py-4 text-xs font-semibold uppercase tracking-[0.18em] text-black hover:bg-[#f4f1ea] transition-colors"
+              className="inline-flex items-center gap-2 rounded-full bg-[#f5f2eb] px-8 py-4 text-xs font-semibold uppercase tracking-[0.18em] text-[#111111] hover:bg-[#8c5a3c] hover:text-[#f5f2eb] transition-colors"
             >
               <MessageCircle className="h-4 w-4" />
               {siteConfig.cta.buttonText}
